@@ -1,0 +1,35 @@
+/* Arabic typography for the Arabic edition */
+html[lang="ar"] body {
+  font-family: "IBM Plex Sans Arabic", "Geeza Pro", Tahoma, Arial, sans-serif;
+  line-height: 1.95;
+  font-size: 18px;
+  font-weight: 400;
+  font-synthesis: none;
+  text-align: start;
+}
+html[lang="ar"] h1,
+html[lang="ar"] h2,
+html[lang="ar"] h3,
+html[lang="ar"] .hero h1 {
+  font-family: "Amiri", "Noto Naskh Arabic", "Geeza Pro", serif;
+  font-weight: 700;
+  letter-spacing: normal;
+  line-height: 1.55;
+  text-align: start;
+}
+html[lang="ar"] button,
+html[lang="ar"] input,
+html[lang="ar"] select,
+html[lang="ar"] textarea {
+  font-family: inherit;
+}
+html[lang="ar"] .btn,
+html[lang="ar"] nav,
+html[lang="ar"] .eyebrow {
+  font-weight: 600;
+  letter-spacing: normal;
+}
+html[lang="ar"] .hero h1 { line-height: 1.45; }
+@media (max-width: 600px) {
+  html[lang="ar"] body { font-size: 17px; }
+}
